@@ -1,0 +1,62 @@
+@import "tailwindcss";
+
+@font-face {
+    font-family: 'Open Sans';
+    src: url("fonts/Open_Sans/OpenSans-Regular.woff2") format('woff2');
+    font-style: normal;
+    font-display: swap;
+    font-weight: 400;
+}
+
+@font-face {
+    font-family: 'Poppins';
+    src: url("fonts/Poppins/Poppins-Regular.woff2") format('woff2');
+    font-style: normal;
+    font-display: swap;
+    font-weight: 400;
+}
+
+@font-face {
+    font-family: 'Poppins';
+    src: url("fonts/Poppins/Poppins-SemiBold.woff2") format('woff2');
+    font-style: normal;
+    font-display: swap;
+    font-weight: 600;
+}
+
+
+
+@theme {
+
+    /* Colors */
+
+    --color-White  : #fff;
+    --color-Black  : #000;
+
+    --color-Gray-400     : #f96464;
+    --color-Gray-100     : #e1e8ee;
+
+    --color-Blue-950     : #00252e;
+
+    --color-Pink-400     : #ff52c1;
+
+    --color-Purple-700   : rgb(104,75,177);
+
+    --color-Magenta-400  : #e880e8;
+
+    /*  Gradient  */
+
+    --color-gradient-1-star : #ff52c1;
+    --color-gradient-1-end  : #9952ff;
+
+    --color-gradient-2-star : #9952ff;
+    --color-gradient-2-end  : #ff52c1;
+
+    /*  Typography  */
+
+    --font-Open-Sans  : 'Open Sans',sans-serif;
+    --font-Poppins    : 'Poppins',sans-serif;
+
+    --background-image-mobile: url("../images/bg-mobile.svg");
+    --background-image-desktop: url("../images/bg-desktop.svg");
+}
